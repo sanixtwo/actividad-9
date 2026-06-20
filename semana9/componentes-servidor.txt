@@ -1,0 +1,5 @@
+Sistema operativo: Es el software base que gestiona directamente el hardware del servidor (como la memoria y el procesador). Proporciona el entorno seguro y los recursos necesarios para que las aplicaciones puedan ejecutarse de forma estable.
+Node.js: Es un entorno de ejecución para JavaScript construido con el motor V8 de Chrome. Permite ejecutar código de programación del lado del servidor de manera asíncrona y eficiente, ideal para aplicaciones en tiempo real.
+Aplicación server.js: Es el archivo de código fuente principal desarrollado por el programador. Contiene la lógica del negocio, define las rutas de la API (como /estado) y configura cómo debe responder el servidor ante cada petición.
+Puerto: Es una interfaz o punto de acceso virtual específico dentro del servidor (identificado por un número). Permite canalizar el tráfico de red entrante directamente hacia la aplicación correcta que está escuchando en ese canal.
+Logs: Son archivos de registro que guardan de forma cronológica la actividad, eventos y errores del sistema. Son fundamentales para auditar accesos, monitorear el comportamiento del servidor y diagnosticar fallas rápidamente.

@@ -1,0 +1,5 @@
+Al ejecutar el comando "node server.js", el entorno de Node.js compila el código e inicializa el servidor local, poniéndolo en un estado de escucha activa para recibir peticiones en el puerto asignado.
+
+En la terminal aparece un mensaje indicando que el servidor se está ejecutando correctamente, detallando por lo general el número del puerto, por ejemplo: "Servidor corriendo en http://localhost:3000".
+
+Cuando se visita la ruta "/estado" desde el navegador o un cliente API, el servidor procesa la solicitud HTTP GET y devuelve una respuesta en formato JSON con la estructura: {"estado": "Servidor funcionando", "servicio": "API comunitaria"}.

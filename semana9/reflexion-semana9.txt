@@ -1,0 +1,7 @@
+La estabilidad y seguridad de los servidores son fundamentales
+ para las plataformas comunitarias, ya que estas herramientas digitales suelen centralizar servicios esenciales,
+  canales de comunicación y datos de ciudadanos vulnerables. Si un servidor falla constantemente, 
+  se interrumpe el acceso a recursos clave y se quiebra la confianza de los usuarios en la gestión tecnológica comunitaria. 
+  Asimismo, la falta de seguridad expone la infraestructura a ciberataques que podrían comprometer información privada o alterar la integridad del servicio. 
+  Garantizar un entorno de servidor robusto y monitoreado no es solo un requerimiento técnico, sino un compromiso ético para asegurar la continuidad del apoyo social,
+   proteger los derechos de la comunidad y potenciar el impacto positivo del proyecto en el territorio.
